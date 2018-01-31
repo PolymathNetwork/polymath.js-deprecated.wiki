@@ -9,7 +9,6 @@
     - getSTOProposal
     - Test the Three LOGS - LogTemplateCreated, LogNewTemplateProposal, LogNewContractProposal
     - subscribe and unsubscribe
-Functions left out on purpose
     - updateTemplateReputation (only the template itself can update this)
     - updateOfferingReputation (only the offering itself can update this)
 
